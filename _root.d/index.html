@@ -1,0 +1,170 @@
+<!DOCTYPE html><html data-vocs="true" lang="en" style="color-scheme:light dark;--vocs-color-accent:light-dark(#2563eb, #60a5fa)"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" href="/vocs/assets/index-Dw15byRV.css" as="style"/><link rel="preload" href="/vocs/assets/_root-CboWbVzG.css" as="style"/><link rel="preload" href="/vocs/assets/vocs-group-icons-42b08e7b67f9.css" as="style"/><link rel="modulepreload" href="/vocs/assets/entry.server-BOyuM0rF.js" crossorigin="" fetchPriority="low"/><link rel="modulepreload" href="/vocs/assets/index-CEsBXeuB.js" crossorigin=""/><link rel="modulepreload" href="/vocs/assets/Head-DfRClWWr.js" crossorigin="" fetchPriority="low"/><link rel="modulepreload" href="/vocs/assets/main-Bj-azuEB.js" crossorigin="" fetchPriority="low"/><link rel="modulepreload" href="/vocs/assets/MdxPageContext-Dvq1diMa.js" crossorigin="" fetchPriority="low"/><link rel="modulepreload" href="/vocs/assets/useConfig-BSjkGrH4.js" crossorigin="" fetchPriority="low"/><link rel="modulepreload" href="/vocs/assets/Root.client-BZFpGOKH.js" crossorigin="" fetchPriority="low"/><link rel="modulepreload" href="/vocs/assets/context-Bm6Djcci-DHFNJg6Q.js" crossorigin="" fetchPriority="low"/><link rel="modulepreload" href="/vocs/assets/anchor-navigation.client-Dajxwjuw.js" crossorigin="" fetchPriority="low"/><meta name="generator" content="Waku"/><meta name="color-scheme" content="light dark"/><title>Vocs v2 基准站</title><link rel="canonical" href="https://page.2401.xyz/vocs/vocs/_root.d"/><link rel="icon" href="/vocs/icon.svg" type="image/svg+xml"/><meta name="robots" content="index, follow"/><meta name="description" content="page2401 静态网站生成对比平台 Vocs v2 (2.14.1) 派生子站：Vite 8 + Waku React 19 RSC + Ondine Rust Mermaid + Agent-First llms.txt"/><meta property="og:type" content="website"/><meta property="og:title" content="Vocs v2 基准站"/><meta property="og:site_name" content="Vocs v2 基准站"/><meta property="og:url" content="https://page.2401.xyz/vocs/vocs/_root.d"/><meta property="og:description" content="page2401 静态网站生成对比平台 Vocs v2 (2.14.1) 派生子站：Vite 8 + Waku React 19 RSC + Ondine Rust Mermaid + Agent-First llms.txt"/><meta name="twitter:card" content="summary_large_image"/><meta name="twitter:title" content="Vocs v2 基准站"/><meta name="twitter:description" content="page2401 静态网站生成对比平台 Vocs v2 (2.14.1) 派生子站：Vite 8 + Waku React 19 RSC + Ondine Rust Mermaid + Agent-First llms.txt"/><link rel="stylesheet" href="/vocs/assets/index-Dw15byRV.css"/><link rel="stylesheet" href="/vocs/assets/_root-CboWbVzG.css"/><link rel="stylesheet" href="/vocs/assets/vocs-group-icons-42b08e7b67f9.css"/><script>(function(){try{var e=document.documentElement;var s=function(t){e.setAttribute('data-vocs-theme',t);e.style.colorScheme=t};var t=localStorage.getItem('vocs-theme');if(t==='light'||t==='dark'){s(t)}else if(window.matchMedia('(prefers-color-scheme:dark)').matches){s('dark')}else if(window.matchMedia('(prefers-color-scheme:light)').matches){s('light')}else{s('dark')}}catch(e){}})()</script><script>(function(){
+  if (typeof window === 'undefined' || window.__vocsPortalThemeSynced) return;
+  window.__vocsPortalThemeSynced = true;
+  var el = document.documentElement;
+  var syncing = false;
+  function applyTheme(t, persistVocs) {
+    if (t !== 'light' && t !== 'dark') return;
+    if (syncing) return;
+    syncing = true;
+    try {
+      if (el.getAttribute('data-vocs-theme') !== t) el.setAttribute('data-vocs-theme', t);
+      if (el.style.colorScheme !== t) el.style.colorScheme = t;
+      if (el.getAttribute('data-theme') !== t) el.setAttribute('data-theme', t);
+      el.classList.toggle('dark', t === 'dark');
+      if (persistVocs) localStorage.setItem('vocs-theme', t);
+    } catch (_) {}
+    syncing = false;
+  }
+  try {
+    var attrTheme = el.getAttribute('data-theme');
+    var portalStored = localStorage.getItem('page2401-theme');
+    var vocsStored = localStorage.getItem('vocs-theme');
+    var initial = (attrTheme === 'dark' || attrTheme === 'light')
+      ? attrTheme
+      : el.classList.contains('dark')
+        ? 'dark'
+        : (portalStored === 'dark' || portalStored === 'light')
+          ? portalStored
+          : (vocsStored === 'dark' || vocsStored === 'light')
+            ? vocsStored
+            : (el.getAttribute('data-vocs-theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+    applyTheme(initial, true);
+  } catch (_) {}
+  var obs = new MutationObserver(function(mutations) {
+    if (syncing) return;
+    for (var i = 0; i < mutations.length; i++) {
+      var m = mutations[i];
+      if (m.attributeName === 'data-theme') {
+        var dt = el.getAttribute('data-theme');
+        if (dt === 'dark' || dt === 'light') { applyTheme(dt, true); return; }
+      }
+      if (m.attributeName === 'class') {
+        var isDark = el.classList.contains('dark');
+        var cur = el.getAttribute('data-vocs-theme');
+        if ((isDark && cur !== 'dark') || (!isDark && el.getAttribute('data-theme') === 'light' && cur !== 'light')) {
+          applyTheme(isDark ? 'dark' : 'light', true);
+          return;
+        }
+      }
+      if (m.attributeName === 'data-vocs-theme' || m.attributeName === 'style') {
+        var vt = el.style.colorScheme === 'dark' || el.style.colorScheme === 'light'
+          ? el.style.colorScheme
+          : el.getAttribute('data-vocs-theme');
+        if (vt === 'dark' || vt === 'light') { applyTheme(vt, false); return; }
+      }
+    }
+  });
+  obs.observe(el, { attributes: true, attributeFilter: ['data-theme', 'class', 'data-vocs-theme', 'style'] });
+})();</script></head><body data-version="1.0"><html data-vocs="true" lang="en" style="color-scheme:light dark;--vocs-color-accent:light-dark(#2563eb, #60a5fa)"><head><link rel="stylesheet" href="/vocs/assets/index-Dw15byRV.css"/><link rel="stylesheet" href="/vocs/assets/_root-CboWbVzG.css"/><link rel="stylesheet" href="/vocs/assets/vocs-group-icons-42b08e7b67f9.css"/><script>(function(){try{var e=document.documentElement;var s=function(t){e.setAttribute('data-vocs-theme',t);e.style.colorScheme=t};var t=localStorage.getItem('vocs-theme');if(t==='light'||t==='dark'){s(t)}else if(window.matchMedia('(prefers-color-scheme:dark)').matches){s('dark')}else if(window.matchMedia('(prefers-color-scheme:light)').matches){s('light')}else{s('dark')}}catch(e){}})()</script><script>(function(){
+  if (typeof window === 'undefined' || window.__vocsPortalThemeSynced) return;
+  window.__vocsPortalThemeSynced = true;
+  var el = document.documentElement;
+  var syncing = false;
+  function applyTheme(t, persistVocs) {
+    if (t !== 'light' && t !== 'dark') return;
+    if (syncing) return;
+    syncing = true;
+    try {
+      if (el.getAttribute('data-vocs-theme') !== t) el.setAttribute('data-vocs-theme', t);
+      if (el.style.colorScheme !== t) el.style.colorScheme = t;
+      if (el.getAttribute('data-theme') !== t) el.setAttribute('data-theme', t);
+      el.classList.toggle('dark', t === 'dark');
+      if (persistVocs) localStorage.setItem('vocs-theme', t);
+    } catch (_) {}
+    syncing = false;
+  }
+  try {
+    var attrTheme = el.getAttribute('data-theme');
+    var portalStored = localStorage.getItem('page2401-theme');
+    var vocsStored = localStorage.getItem('vocs-theme');
+    var initial = (attrTheme === 'dark' || attrTheme === 'light')
+      ? attrTheme
+      : el.classList.contains('dark')
+        ? 'dark'
+        : (portalStored === 'dark' || portalStored === 'light')
+          ? portalStored
+          : (vocsStored === 'dark' || vocsStored === 'light')
+            ? vocsStored
+            : (el.getAttribute('data-vocs-theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'));
+    applyTheme(initial, true);
+  } catch (_) {}
+  var obs = new MutationObserver(function(mutations) {
+    if (syncing) return;
+    for (var i = 0; i < mutations.length; i++) {
+      var m = mutations[i];
+      if (m.attributeName === 'data-theme') {
+        var dt = el.getAttribute('data-theme');
+        if (dt === 'dark' || dt === 'light') { applyTheme(dt, true); return; }
+      }
+      if (m.attributeName === 'class') {
+        var isDark = el.classList.contains('dark');
+        var cur = el.getAttribute('data-vocs-theme');
+        if ((isDark && cur !== 'dark') || (!isDark && el.getAttribute('data-theme') === 'light' && cur !== 'light')) {
+          applyTheme(isDark ? 'dark' : 'light', true);
+          return;
+        }
+      }
+      if (m.attributeName === 'data-vocs-theme' || m.attributeName === 'style') {
+        var vt = el.style.colorScheme === 'dark' || el.style.colorScheme === 'light'
+          ? el.style.colorScheme
+          : el.getAttribute('data-vocs-theme');
+        if (vt === 'dark' || vt === 'light') { applyTheme(vt, false); return; }
+      }
+    }
+  });
+  obs.observe(el, { attributes: true, attributeFilter: ['data-theme', 'class', 'data-vocs-theme', 'style'] });
+})();</script></head><body data-version="1.0"></body></html><script id="_R_">{
+let leaving = false;
+window.addEventListener('beforeunload', function () {
+leaving = true;
+});
+window.addEventListener('pageshow', function (e) {
+if (e.persisted) {
+leaving = false;
+}
+});
+window.addEventListener('vite:preloadError', function (e) {
+if (leaving) {
+return;
+}
+var key = 'waku:preload-error-build-id';
+var canRetry = false;
+try {
+canRetry = sessionStorage.getItem(key) !== "Wn3XHeRO";
+sessionStorage.setItem(key, "Wn3XHeRO");
+} catch {
+canRetry = false;
+}
+if (!canRetry) {
+return;
+}
+e.preventDefault();
+var reload = function () {
+window.location.reload();
+};
+if (document.readyState === 'loading') {
+document.addEventListener('DOMContentLoaded', reload);
+} else {
+reload();
+}
+});
+}
+globalThis.__WAKU_HYDRATE__ = true;
+globalThis.__WAKU_INITIAL_RSC__ = (() => {const e = {};e.response = Promise.resolve(new Response(new ReadableStream({start(c) {const d = (window.__FLIGHT_DATA ||= []);const t = new TextEncoder();const f = (s) => c.enqueue(typeof s === 'string' ? t.encode(s) : s);d.forEach(f);d.length = 0;d.push = f;const close = () => c.close();if (document.readyState === 'loading') {document.addEventListener('DOMContentLoaded', close);} else {close();}}})));return e;})();import("/vocs/assets/index-CEsBXeuB.js").catch((err) => {
+    var e = new Event('vite:preloadError', { cancelable: true });
+    e.payload = err;
+    window.dispatchEvent(e);
+    if (!e.defaultPrevented) {
+      throw err;
+    }
+  });
+globalThis.__WAKU_ROUTER_PREFETCH__ = (path, callback) => {
+  const ids = ["/vocs/assets/Head-DfRClWWr.js","/vocs/assets/index-CEsBXeuB.js","/vocs/assets/main-Bj-azuEB.js","/vocs/assets/MdxPageContext-Dvq1diMa.js","/vocs/assets/useConfig-BSjkGrH4.js","/vocs/assets/Root.client-BZFpGOKH.js","/vocs/assets/context-Bm6Djcci-DHFNJg6Q.js","/vocs/assets/anchor-navigation.client-Dajxwjuw.js","/vocs/assets/entry.server-BOyuM0rF.js","/vocs/assets/Layout.client-Bex1NLd0.js","/vocs/assets/external-link-DzbwEtH3.js","/vocs/assets/Link-By5neVVs.js","/vocs/assets/clsx-DyCi4zV7.js","/vocs/assets/x-xSpR-9mP.js","/vocs/assets/Changelog.client-DJW2NTwC.js","/vocs/assets/CodeToHtml.client-BiHExfgm.js"];
+  const indexesByRegExp = {"^/404\\.d$":[0,1,2,3,4,5,6,7,8],"^/_root\\.d$":[0,1,2,3,4,5,6,7,8],"^/$":[0,1,2,3,4,5,6,7,8,9,10,11,12,13],"^/01-annotations$":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],"^/02-diagrams$":[0,1,2,3,4,5,6,7,8,9,10,11,12,13],"^/05-code-blocks$":[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15],"^/04-directory$":[0,1,2,3,4,5,6,7,8,9,10,11,12,13],"^/04-directory/nested/01-order-and-url$":[8,1,0,2,3,4,5,6,7,9,10,11,12,13],"^/404$":[0,1,2,3,4,5,6,7,8],"^/03-math$":[0,1,2,3,4,5,6,7,8,9,10,11,12,13],"^/04-directory/nested/02-sidebar-sync$":[0,1,2,3,4,5,6,7,8,9,10,11,12,13]};
+  const key = Object.keys(indexesByRegExp).find((key) => new RegExp(key).test(path));
+  for (const idx of indexesByRegExp[key] || []) {
+    callback(ids[idx]);
+  }
+};
+</script><script>(self.__FLIGHT_DATA||=[]).push("1:I[\"a649994c24a6\",[],\"Head\",1]\n2:I[\"4cd9b2542026\",[],\"Root_client\",1]\n3:\"Children_UNSTABLE\"\n4:I[\"cf187f3afe9a\",[],\"$3\",1]\n5:\"ScrollRestoration\"\n6:I[\"9b5d422c5822\",[],\"$5\",1]\n7:I[\"cf187f3afe9a\",[],\"Slot_UNSTABLE\",1]\n:HL[\"/vocs/assets/index-Dw15byRV.css\",\"style\"]\n:HL[\"/vocs/assets/_root-CboWbVzG.css\",\"style\"]\n:HL[\"/vocs/assets/vocs-group-icons-42b08e7b67f9.css\",\"style\"]\n0:{\"root\":[[\"$undefined\"],[\"$\",\"html\",null,{\"data-vocs\":true,\"lang\":\"en\",\"style\":{\"colorScheme\":\"light dark\",\"--vocs-color-accent\":\"light-dark(#2563eb, #60a5fa)\"},\"suppressHydrationWarning\":true,\"children\":[[\"$\",\"head\",null,{\"children\":[[\"$\",\"meta\",null,{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",null,{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"link\",null,{\"rel\":\"stylesheet\",\"href\":\"/vocs/assets/index-Dw15byRV.css\"}],[\"$\",\"link\",null,{\"rel\":\"stylesheet\",\"href\":\"/vocs/assets/_root-CboWbVzG.css\"}],[\"$\",\"link\",null,{\"rel\":\"stylesheet\",\"href\":\"/vocs/assets/vocs-group-icons-42b08e7b67f9.css\"}],[\"$\",\"$L1\",null,{\"includeJsonLd\":false}]]}],[\"$\",\"body\",null,{\"data-version\":\"1.0\",\"children\":[[\"$\",\"$L2\",null,{\"children\":[\"$\",\"$L4\",null,{}]}],[\"$\",\"$L6\",null,{}]]}]]}]],\"route:/_root.d\":[\"$\",\"$L7\",null,{\"id\":\"page:/_root.d\"}],\"page:/_root.d\":[[\"$undefined\"],[\"$\",\"html\",null,{\"data-vocs\":true,\"lang\":\"en\",\"style\":{\"colorScheme\":\"light dark\",\"--vocs-color-accent\":\"light-dark(#2563eb, #60a5fa)\"},\"suppressHydrationWarning\":true,\"children\":[[\"$\",\"head\",null,{\"children\":[[\"$\",\"meta\",null,{\"charSet\":\"utf-8\"}],[\"$\",\"meta\",null,{\"name\":\"viewport\",\"content\":\"width=device-width, initial-scale=1\"}],[\"$\",\"link\",null,{\"rel\":\"stylesheet\",\"href\":\"/vocs/assets/index-Dw15byRV.css\"}],[\"$\",\"link\",null,{\"rel\":\"stylesheet\",\"href\":\"/vocs/assets/_root-CboWbVzG.css\"}],[\"$\",\"link\",null,{\"rel\":\"stylesheet\",\"href\":\"/vocs/assets/vocs-group-icons-42b08e7b67f9.css\"}],[\"$\",\"$L1\",null,{\"includeJsonLd\":false}]]}],[\"$\",\"body\",null,{\"data-version\":\"1.0\",\"children\":[[\"$\",\"$L2\",null,{\"children\":[\"$\",\"$L4\",null,{}]}],[\"$\",\"$L6\",null,{}]]}]]}]],\"ROUTE\":[\"/_root.d\",\"\"],\"HAS404\":true,\"IS_STATIC\":true,\"INTENT\":null,\"_buildId\":\"Wn3XHeRO\",\"_etags\":{\"root\":1,\"route:/_root.d\":1,\"page:/_root.d\":1}}\n")</script></body></html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://page.2401.xyz/vocs/sitemap.xml

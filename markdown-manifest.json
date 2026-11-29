@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "files": {
+    "/01-annotations.md": "81313fc1c3d4ae689adf10579b451dc6de78de3212d8688031da24de76b91a19",
+    "/02-diagrams.md": "55281e23369e1592c5bfcdab9d62c5768612b7993dafccd3fd3cf826e8770fd1",
+    "/03-math.md": "481d38216211fc7b4a94af81be50efb1bf11d8ede9e95d8dd191460ac0370bfd",
+    "/04-directory.md": "d2df80913113b8b60cb56abfdedb45abd34c0afd9d215c78a83a9a7cb538f533",
+    "/04-directory/nested/01-order-and-url.md": "b9a1c89400db38ca63a507274f1fff8405e6def2a520fb48eb649301928a748e",
+    "/04-directory/nested/02-sidebar-sync.md": "e8f4fc240893ef2d70cb97f79be7d2d2fb0e8570a2972c00eaf709f5bc618742",
+    "/05-code-blocks.md": "0895ae08f8e6c7ffa4f0bb0766b8559146369f9f2db6533ae3d10c1b43ab3802",
+    "/index.md": "0114fc9488a30b52a2871bdbb8a701523d84343ec757a94ea74e108816a39ac8",
+    "/llms-full.txt": "bae9208a8021e4906b6391344905b2a2abb13991189805564d2758ef59f81a6e",
+    "/llms.txt": "9e42b7412095bab19310f216c1f9e738a7f942743450543bb7cbc6597960d18b"
+  }
+}

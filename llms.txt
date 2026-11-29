@@ -1,0 +1,12 @@
+# Vocs v2 基准站
+
+page2401 静态网站生成对比平台 Vocs v2 (2.14.1) 派生子站：Vite 8 + Waku React 19 RSC + Ondine Rust Mermaid + Agent-First llms.txt
+
+- [00. 概览与版本档案 (Vocs v2 · Agent-First + Waku RSC)](/index.md): 锁定版本 vocs@2.14.1 + waku@1.0.0-rc.5 + vite@8.4.0 · 轻量 React 19 RSC 静态导出 + Ondine Rust Mermaid + 原生 llms.txt 实测
+- [01. 专属标注与元数据](/01-annotations.md): 实测 Vocs v2 (2.14.1) 的 Frontmatter 与标题副文本提取、:::note/:::tip[标题] 容器指令、原生 <details> 与 GFM Alerts 直通表现。
+- [02. 流程图与时序图](/02-diagrams.md): 实测 Vocs v2 (2.14.1) 内置 ondine@0.0.3 (Rust Wasm) 编译期零客户端 JS 渲染原生 mermaid 围栏代码块。
+- [03. 数学公式排版](/03-math.md): 实测 Vocs v2 + remark-math@6.0.0 + rehype-katex@7.0.1 + 本地打包 katex@0.19.1 样式与字体的构建期渲染表现。
+- [04. 目录结构与路由取舍](/04-directory.md): 实测 Vocs v2 (2.14.1) 的 src/pages/ 文件系统路由、仓库根 README.md 天然隔离、相对 .mdx 互链解析与 vocs.config.ts 侧边栏编排。
+- [嵌套子页 A：排序前缀与 URL 纯净度权衡](/04-directory/nested/01-order-and-url.md): 检验 Vocs v2 文件系统路由对 01- 排序前缀的映射规则与相对 .mdx 互链解析。
+- [嵌套子页 B：多级子目录与侧边栏同步机制](/04-directory/nested/02-sidebar-sync.md): 检验 Vocs v2 在 vocs.config.ts 中集中编排多级中文侧边栏分组与死链校验的工程体验。
+- [05. 高阶代码块与语法高亮](/05-code-blocks.md): 实测 Vocs v2 (2.14.1) 内置 Shiki 3.23 + Twoslash 类型悬浮提示、[filename] 标题栏、[!code hl] / [!code focus]、[!code ++] 词法 Diff 与 :::code-group。
