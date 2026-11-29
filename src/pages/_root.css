@@ -1,0 +1,34 @@
+@import 'katex/dist/katex.min.css';
+
+:root {
+  --vocs-font-family:
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    'PingFang SC',
+    'Hiragino Sans GB',
+    'Microsoft YaHei',
+    'Noto Sans CJK SC',
+    sans-serif;
+  --vocs-font-family-mono:
+    ui-monospace,
+    SFMono-Regular,
+    Menlo,
+    Monaco,
+    Consolas,
+    'Liberation Mono',
+    'DejaVu Sans Mono',
+    monospace;
+}
+
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.5rem 0;
+}
+
+.ondine-diagram {
+  margin: 1.25rem 0;
+  overflow-x: auto;
+}

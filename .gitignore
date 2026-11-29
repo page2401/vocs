@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vocs/
+.waku/
+src/pages.gen.ts
+.DS_Store

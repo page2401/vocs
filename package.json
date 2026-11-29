@@ -1,0 +1,34 @@
+{
+  "name": "@page2401/vocs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "SSG Benchmark Submodule — Vocs 2.14.1 + Waku 1.0.0-rc.5 + React 19.3.1 + Vite 8.4.0 + Ondine 0.0.3 + KaTeX 0.19.1",
+  "scripts": {
+    "dev": "vocs dev",
+    "build": "vocs build && node scripts/postbuild.mjs",
+    "preview": "vocs preview"
+  },
+  "dependencies": {
+    "@vocs/twoslash-rust": "0.1.0",
+    "katex": "0.19.1",
+    "minisearch": "7.2.0",
+    "ondine": "0.0.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "rehype-katex": "7.0.1",
+    "remark-math": "6.0.0",
+    "shiki": "3.23.0",
+    "vocs": "2.14.1",
+    "waku": "1.0.0-rc.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3",
+    "vite": "8.4.0"
+  }
+}
